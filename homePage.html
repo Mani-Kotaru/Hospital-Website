@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Riverbend Hospital — Care You Can Trust</title>
+ 
+<!-- Bootstrap 4 -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/css/bootstrap.min.css">
+<!-- Font Awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <!--CSS styles-->
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+ 
+<!-- Top strip -->
+<div class="topbar">
+  <div class="container d-flex flex-wrap justify-content-between align-items-center">
+    <div><i class="fa-solid fa-phone-volume mr-1"></i> Emergency: <a href="tel:+18005551234">+1 (800) 555-1234</a> &nbsp;|&nbsp; <i class="fa-regular fa-clock mr-1"></i> Open 24/7</div>
+    <div class="d-none d-md-block">
+      <a href="#appointment" class="mr-3"><i class="fa-regular fa-calendar-check mr-1"></i> Book Appointment</a>
+      <a href="mailto:hello@riverbendhospital.org"><i class="fa-regular fa-envelope mr-1"></i> hello@riverbendhospital.org</a>
+    </div>
+  </div>
+</div>
+ 
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#"><i class="fa-solid fa-heart-pulse mr-2"></i>Riverbend<span style="color:var(--sage)">.</span></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+      <ul class="navbar-nav align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="./homePage.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="./aboutPage.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="./departmentsPage.html">Departments</a></li>
+        <li class="nav-item"><a class="nav-link" href="./doctorsPage.html">Doctors</a></li>
+        <li class="nav-item"><a class="nav-link" href="./PatientReviewsPage.html">Patients</a></li>
+        <li class="nav-item ml-lg-2 mt-2 mt-lg-0"><a class="btn btn-coral btn-sm" href="./BookAppointmentPage.html">Book Appointment</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ 
+<!-- Hero -->
+<header class="hero" id="home">
+  <svg class="hero-ekg-bg" viewBox="0 0 1200 100" preserveAspectRatio="none">
+    <polyline points="0,50 150,50 180,10 210,90 240,50 400,50 430,20 460,80 490,50 1200,50"
+      fill="none" stroke="#ffffff" stroke-width="2"/>
+  </svg>
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6">
+        <div class="eyebrow mb-2">Riverbend General Hospital</div>
+        <h1 class="mb-3">Care that shows up<br>before you have to ask.</h1>
+        <p class="lead mb-4">Full-spectrum medical care from a team that treats your file like a person, not a number. Same-day appointments, 24/7 emergency care, and specialists across 12 departments.</p>
+        <div class="d-flex flex-wrap">
+          <a href="#appointment" class="btn btn-coral mr-3 mb-2">Book an Appointment</a>
+          <a href="tel:+18005551234" class="btn btn-outline-teal mb-2" style="color:#fff; border-color:rgba(255,255,255,.5);">
+            <i class="fa-solid fa-phone mr-1"></i> Emergency Line
+          </a>
+        </div>
+ 
+        <div class="row hero-stats">
+          <div class="col-4">
+            <div class="stat-num">40+</div>
+            <div class="stat-label">Specialists</div>
+          </div>
+          <div class="col-4">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Emergency Care</div>
+          </div>
+          <div class="col-4">
+            <div class="stat-num">98%</div>
+            <div class="stat-label">Patient Satisfaction</div>
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-lg-5 offset-lg-1">
+        <div class="hero-card">
+          <i class="fa-solid fa-house-medical mb-2" style="font-size:1.6rem;"></i>
+          <h4 class="mb-3" style="color:var(--teal-deep);">Find the right care, fast</h4>
+          <form>
+            <div class="form-group">
+              <label class="small font-weight-bold">Department</label>
+              <select class="form-control">
+                <option>Cardiology</option>
+                <option>Pediatrics</option>
+                <option>Orthopedics</option>
+                <option>Neurology</option>
+                <option>General Medicine</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="small font-weight-bold">Preferred Date</label>
+              <input type="date" class="form-control">
+            </div>
+            <a href="#appointment" class="btn btn-coral btn-block">Check Availability</a>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+ 
+<!-- EKG divider -->
+<svg class="ekg-divider" viewBox="0 0 1200 34" preserveAspectRatio="none">
+  <path d="M0,17 L470,17 L490,2 L510,32 L530,17 L1200,17"/>
+</svg>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.6.2/js/bootstrap.min.js"></script>
+ </body>
+ </html>
